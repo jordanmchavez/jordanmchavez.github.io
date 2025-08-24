@@ -1,3 +1,3 @@
 git add --all
-git commit --allow-empty-commit-message --no-edit
+git commit --allow-empty-message --no-edit
 git push
